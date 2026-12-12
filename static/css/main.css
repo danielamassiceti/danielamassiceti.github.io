@@ -60,7 +60,8 @@ body {
     height: auto;
     aspect-ratio: 1 / 1;
     object-fit: contain;
-    background-color: #ff713f;
+    background: linear-gradient(#e0612c, #e96c36 25%, #ea6d37 50%, #ed6e39 75%, #e0612c) left / 50% 100% no-repeat,
+        linear-gradient(#d3511f, #e3622b 25%, #e4632c 50%, #e5642d 75%, #d8521f) right / 50% 100% no-repeat;
     object-position: center top;
     margin-bottom: 10px;
     margin-top: 30px;
