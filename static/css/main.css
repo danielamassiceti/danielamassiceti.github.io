@@ -56,10 +56,11 @@ body {
 .profile-photo {
     border-radius: 50%;
     width: 100%; /* Responsive width */
-    max-width: 200px; /* Maximum size */
+    max-width: 300px; /* Maximum size */
     height: auto;
     aspect-ratio: 1 / 1;
-    object-fit: cover;
+    object-fit: contain;
+    background-color: #ff713f;
     object-position: center top;
     margin-bottom: 10px;
     margin-top: 30px;
